@@ -399,3 +399,10 @@ section, .site-footer { padding: var(--pad); }
   height: 380px;
   border: 0;
 }
+
+/* Services & Experience pages */
+.service .heading { font-size: clamp(1.4rem, 2vw, 1.8rem); margin-bottom: 1rem; overflow-wrap: break-word; }
+.page-section .rule { max-width: 600px; margin-left: auto; margin-right: auto; }
+.steps-grid { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 900px) { .steps-grid { grid-template-columns: repeat(2, 1fr); max-width: none; } }
+@media (max-width: 560px) { .steps-grid { grid-template-columns: 1fr; } }
